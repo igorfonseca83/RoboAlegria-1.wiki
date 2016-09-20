@@ -10,5 +10,7 @@ Este projeto possui apoio da ASEBS (http://www.asebs.org/).
 ## Outros links do projeto
 
 https://www.facebook.com/robodaalegria/
+
 https://hackaday.io/project/12873-rob-da-alegria-joy-robot
+
 https://www.hackster.io/igorF2/robo-da-alegria-joy-robot-85e178
